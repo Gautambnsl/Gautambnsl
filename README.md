@@ -1,91 +1,86 @@
-# Welcome to my corner of the web! I'm Gautam, turning ideas into decentralized reality. 👋
-Welcome to my GitHub profile! I’m a passionate blockchain developer with experience building dApps on Ethereum, Starknet, and Solana.
+# Hi, I'm Gautam 👋 — building at the Blockchain × AI intersection
 
-🌟 **Blockchain Dev | Smart Contracts | Web3 Integrator | Auditor** 🌟
+**Smart Contract Engineer** with 4+ years shipping production DeFi, cross-chain systems, and zk-based architectures on **Ethereum, Canton, Starknet, and EVM chains** — now integrating **AI agents and LLM-driven automation** into DeFi infrastructure.
 
-- 🔧 I enjoy building on-chain games, DeFi apps, and experimenting with zero-knowledge proofs.
-- 📫 Reach me on [LinkedIn](https://linkedin.com/in/gautambnsl) or [Twitter](https://twitter.com/gautambnsl).
+🌟 **Solidity · Daml (Canton) · Cairo · Security Audits · AI Agents** 🌟
+- 📫 Reach me: [LinkedIn](https://linkedin.com/in/gautambnsl) · [Twitter/X](https://twitter.com/gautambnsl)
 
 ---
 
 ### My Tech Stack 💻
 
+**Smart Contracts & Chains**
+
 ![Solidity](https://img.shields.io/badge/-Solidity-363636?style=flat&logo=solidity&logoColor=white)
-![Rust](https://img.shields.io/badge/-Rust-black?style=flat&logo=rust)
-![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-![Ethereum](https://img.shields.io/badge/-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
-![Ethers.js](https://img.shields.io/badge/-Ethers.js-3C3C3D?style=flat&logo=javascript&logoColor=white)
-![Hardhat](https://img.shields.io/badge/-Hardhat-faa918?style=flat&logo=hardhat)
+![Daml](https://img.shields.io/badge/-Daml%20(Canton)-4A154B?style=flat&logo=digitalocean&logoColor=white)
 ![Cairo](https://img.shields.io/badge/-Cairo-FF5733?style=flat&logo=Starknet&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-black?style=flat&logo=rust)
+![Ethereum](https://img.shields.io/badge/-Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
+![Arbitrum](https://img.shields.io/badge/-Arbitrum-2D374B?style=flat&logo=ethereum&logoColor=white)
 ![Starknet](https://img.shields.io/badge/-Starknet-000000?style=flat&logo=starknet)
 ![zk-SNARKs](https://img.shields.io/badge/-zk--SNARKs-9C27B0?style=flat&logo=cryptography&logoColor=white)
-![Zero Knowledge](https://img.shields.io/badge/-Zero_Knowledge-673AB7?style=flat&logo=privacy)
-![Solana](https://img.shields.io/badge/-Solana-4E44CE?style=flat&logo=solana&logoColor=white)
-![IPFS](https://img.shields.io/badge/-IPFS-65C2CB?style=flat&logo=ipfs&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Truffle](https://img.shields.io/badge/-Truffle-8C5434?style=flat&logo=truffle&logoColor=white)
-![Ganache](https://img.shields.io/badge/-Ganache-8C5434?style=flat&logo=ethereum&logoColor=white)
-![Web3.js](https://img.shields.io/badge/-Web3.js-F16822?style=flat&logo=javascript&logoColor=white)
-![Graph Protocol](https://img.shields.io/badge/-TheGraph-3E2E7E?style=flat&logo=thegraph&logoColor=white)
 
+**AI & Automation**
+
+![Claude API](https://img.shields.io/badge/-Claude%20API-D97757?style=flat&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/-OpenAI%20API-412991?style=flat&logo=openai&logoColor=white)
+![AI Agents](https://img.shields.io/badge/-AI%20Agents-0B5FFF?style=flat&logo=robotframework&logoColor=white)
+![MCP](https://img.shields.io/badge/-MCP-1a1a2e?style=flat&logo=protocols&logoColor=white)
+
+**Tooling & Infra**
+
+![Foundry](https://img.shields.io/badge/-Foundry-f0b90b?style=flat&logo=ethereum&logoColor=black)
+![Hardhat](https://img.shields.io/badge/-Hardhat-faa918?style=flat&logo=hardhat)
+![Ethers.js](https://img.shields.io/badge/-Ethers.js-3C3C3D?style=flat&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![IPFS](https://img.shields.io/badge/-IPFS-65C2CB?style=flat&logo=ipfs&logoColor=white)
+![The Graph](https://img.shields.io/badge/-TheGraph-3E2E7E?style=flat&logo=thegraph&logoColor=white)
 
 ---
 
 ### 🚀 Featured Projects
-- 🔥 **Stark AI Art**: AI art marketplace powered by Starknet.
-- 🚀 **ZkElect**: Secure voting platform with zk-SNARKs and Minimal Anti-Collusion Infrastructure (MACI).
-- 👑 **Bequest Protocol**: A protocol enabling users to leave their digital assets, such as wrapped coins and tokens, to their next wallet or beneficiary's address, ensuring your crypto is never lost.
-- 🎨 **Aiverse NFT**: Own a piece of AI! These NFTs are minted from images generated by two AI models working in sync, based on one of the largest models ever trained in Russia. Holders gain access to exclusive features coming soon.
-- 💱 **FiananSu**: A project focused on creating and promoting DeFi on the **FVM ecosystem**. FiananSu offers DeFi products like a decentralized exchange, token bridge, and overcollateralized lending all within a single platform.
-- 🌐 **Relift**: A web3 donation platform providing borderless, transparent, and decentralized disaster relief support. Blockchain technology enables trustless liquidity distribution to victims in disaster-hit areas.
+
+- 👑 **Bequest Protocol** — Trustless crypto-inheritance using multisig + timelocks, so your digital assets are never lost. PoC validated with 100+ test users.
+- 🗳️ **ZkElect** — Secure, anonymous voting with **zk-SNARKs** and Minimal Anti-Collusion Infrastructure (**MACI**).
+- 💱 **FinanSu** — Full DeFi suite (DEX, token bridge, over-collateralized lending) on the **FVM ecosystem**.
+- 🎨 **Aiverse NFT** — **AI-generated NFT collection** (dual-model generative art pipeline); $3.6K in mint revenue.
+- 🌐 **Relift** — Web3 disaster-relief platform: borderless, transparent, on-chain donation routing to disaster-hit areas.
+- 🖼️ **Stark AI Art** — AI art marketplace powered by **Starknet**.
 
 ---
 
 ### 🏆 Achievements
-- 🏅 **ECMP Reward** – Received a reward of **$80,000** from **Starknet (Starkware)** for my contributions.
-- 🏆 **ETHIstanbul Hackathon (ETHGlobal)** – Secured **$2,600** in prize money at this ETHGlobal event.
-- 🏆 **ETHIndia Hackathon (ETHGlobal)** – Won a **$600** prize at the ETHIndia Hackathon.
-- 🖼️ **Aiverse NFT Project** – Led the **Aiverse NFT project**, transacting NFTs valued at **$3,600**.
-- 🏅 **Unfold22 Hackathon** – Secured a **$500** prize at the Unfold22 Hackathon for my project.
-- 💰 **Grants** – Successfully received approximately **$10,000** in grants to fund my blockchain projects.
-- 🎖️ **Starkware Reward Recipient** – Recognized by Starkware for contributions to the Starknet ecosystem.
-- 🔨 **Built a Token Swap Platform** – Single-handedly developed a swap platform for Edexa tokens, deployed on Ethereum, Polygon, and BSC.
-- 📜 **Contract Auditor at Nethermind** – Conducted smart contract audits, ensuring robust security in decentralized applications.
-- 🎮 **Created On-Chain Game 'Treasure Hunt'** – Designed a grid-based Ethereum game with dynamic treasure movement and reward system.
-- 🌍 **Contributed to Open-Source Blockchain Projects** – Worked on various decentralized applications integrating smart contracts and blockchain platforms.
-- 🎓 **Solidity Developer Certification** – Mastered Solidity, Rust, and blockchain security practices.
+
+- 🏅 **$80,000 ECMP Reward** — Starknet (StarkWare) for ecosystem contributions.
+- 💰 **$15,000+ in grants** across multiple Web3 projects.
+- 🏆 **ETHGlobal Hackathon wins** — ETHIstanbul ($2,600), ETHIndia ($2,000), Unfold22 ($500).
+- 📜 **Security Researcher at Nethermind** — audits & formal verification for high-TVL protocols.
+- 📈 **$1M+ TVL** — contributed production contracts powering significant on-chain liquidity.
+- 🔨 **Multi-chain token swap platform** — built solo and deployed on Ethereum, Polygon & BSC (edeXa).
+- 🎮 **On-chain game "Treasure Hunt"** — grid-based Ethereum game with dynamic treasure movement.
 
 ---
 
-### 🔒 Zero Knowledge Proofs (zk-SNARKs) and Privacy in Blockchain
+### 🔒 Zero-Knowledge & Privacy
 
-As a blockchain developer, I’m passionate about the future of **zero-knowledge technology**, particularly its role in enhancing privacy and scalability on decentralized networks.
-
-- **Zero-Knowledge Proofs**: A cryptographic method where one party (the prover) can prove to another party (the verifier) that a statement is true without revealing the actual information. This is crucial in privacy-preserving applications like anonymous transactions, confidential voting systems, and decentralized identity.
-  
-- **zk-SNARKs (Zero-Knowledge Succinct Non-Interactive Argument of Knowledge)**: I've worked extensively with zk-SNARKs, using them in the **ZkElect** project to ensure secure and anonymous voting, preventing voter influence and ensuring anti-collusion with **Minimal Anti-Collusion Infrastructure (MACI)**.
-
-  Zero-knowledge proofs are especially exciting because they allow users to prove ownership or correctness of data without exposing the data itself. This has applications in:
-  - Privacy-focused financial transactions (e.g., **Zcash**).
-  - Scalable off-chain solutions like **zk-Rollups** (as used on **Starknet**).
-  - **Decentralized identity** verification and anonymous credentials.
-
-- **Future Focus**: I'm particularly interested in the intersection of zk-SNARKs with scalability solutions like **Starknet** and how we can create a more privacy-focused, secure Web3 ecosystem using these cryptographic methods.
-
+I'm deeply interested in **zk technology** for privacy and scalability — I've shipped zk-SNARK circuits with **MACI** in ZkElect for collusion-resistant anonymous voting, and I follow the zk-Rollup space closely through my Starknet/Cairo work. Current focus: where **ZK meets AI agents** — verifiable off-chain computation for on-chain automation.
 
 ---
 
 ### 🖥️ Top Languages
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gautambnsl&layout=compact)
 
 ---
 
 ### 🌐 Connect with Me
+
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/gautambnsl)
 [![Twitter](https://img.shields.io/badge/-Twitter-1da1f2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/gautambnsl)
-
----
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=gautambnsl&color=green)
