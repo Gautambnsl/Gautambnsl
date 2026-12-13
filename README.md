@@ -1,8 +1,8 @@
-# Hi, I'm Gautam 👋 — building at the Blockchain × AI intersection
+# Hi, I'm Gautam 👋 — Senior Backend Engineer | AI & Blockchain
 
-**Smart Contract Engineer** with 4+ years shipping production DeFi, cross-chain systems, and zk-based architectures on **Ethereum, Canton, Starknet, and EVM chains** — now integrating **AI agents and LLM-driven automation** into DeFi infrastructure.
+**Senior backend engineer** with 4+ years building production systems where **AI and blockchain** meet. I ship backend services, APIs and SDKs in **Node.js, TypeScript and Go**, and write the **Solidity / EVM smart contracts** they run on — DeFi protocols, a cross-chain bridge and a typed SDK. Now building **AI backends**: AI agents, LLM APIs, RAG and MCP servers that read on-chain data and execute transactions.
 
-🌟 **Solidity · Daml (Canton) · Cairo · Security Audits · AI Agents** 🌟
+🌟 **Node.js · TypeScript · Go · Solidity / EVM · AI Agents · Security Audits** 🌟
 - 📫 Reach me: [LinkedIn](https://linkedin.com/in/gautambnsl) · [Twitter/X](https://twitter.com/gautambnsl)
 
 ---
